@@ -1,0 +1,6 @@
+@backend_dotnet_HostAddress = http://0.0.0.0:8080
+
+GET {{backend_dotnet_HostAddress}}/api/MarcasAutos
+Accept: application/json
+
+###
